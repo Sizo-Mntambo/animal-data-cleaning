@@ -1,0 +1,33 @@
+coach_id,team_id,coach_name,appointed_date,wins,salary_m_per_year
+1,1,Pep Guardiola (caretaker),01/07/2024,10,
+2,1,Daniel Farke (caretaker),01/07/2024,10,20.5
+3,2,Unai Emery,01/07/2024,,£20m
+4,2,Scott Parker,,15,£20m
+5,3,Pep Guardiola,01/07/2024,,
+6,4,Arne Slot,,12,20.5
+7,4,Eddie Howe (caretaker),,10,£20m
+8,5,Daniel Farke (caretaker),2024-06-15,12,
+9,5,Oliver Glasner,,15,
+10,6,Marco Silva,,,
+11,7,Arne Slot,2024-06-15,,20.5
+12,8,Daniel Farke (caretaker),,10,
+13,8,Oliver Glasner (caretaker),2024-06-15,10,
+14,9,Daniel Farke (caretaker),2024-06-15,12,
+15,10,Mikel Arteta,01/07/2024,,
+16,10,Roberto De Zerbi (caretaker),,10,20.5
+17,11,David Moyes (caretaker),,12,20.5
+18,12,Scott Parker,,12,
+19,12,Pep Guardiola,,10,20.5
+20,13,Scott Parker (caretaker),,12,
+21,13,Enzo Maresca (caretaker),,12,£20m
+22,14,Eddie Howe (caretaker),01/07/2024,12,20.5
+23,14,Oliver Glasner (caretaker),,,
+24,15,Pep Guardiola,01/07/2024,12,20.5
+25,15,Pep Guardiola,,,
+26,16,Roberto De Zerbi,01/07/2024,10,
+27,17,Roberto De Zerbi (caretaker),2024-06-15,10,£20m
+28,18,Eddie Howe (caretaker),,15,
+29,19,Unai Emery,,12,
+30,19,Arne Slot,01/07/2024,15,20.5
+31,20,Arne Slot,2024-06-15,15,20.5
+32,20,Scott Parker (caretaker),01/07/2024,,£20m

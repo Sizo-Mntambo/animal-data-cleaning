@@ -1,0 +1,21 @@
+team_id,team_name,founded_yr,stadium_name,capacity,city
+1,Arsenal,,Goodison Park,60000,Birmingham
+2,Aston Villa,N/A,"Vitality Stadium, London",,London
+3,Bournemouth,1886,Selhurst Park,60000,
+4,Brentford United,1886,"St. James' Park, London",,Birmingham
+5,Brighton United,18xx,Goodison Park,60000,Manchester
+6,Burnley,,Etihad Stadium,"60,000",Manchester
+7,Chelsea FC,,St. James' Park,38750,London
+8,Crystal Palace FC,N/A,Anfield,,London
+9,everton,18xx,Vitality Stadium,,Liverpool
+10,Fulham FC,1992,Anfield,"60,000",Manchester
+11,leeds united,18xx,Vitality Stadium,60000,Birmingham
+12,Liverpool United,1992,Goodison Park,"60,000",London
+13,manchester city,,"Elland Road, London","60,000",London
+14,manchester united,N/A,Elland Road,38750,Liverpool
+15,Newcastle United United,1886,Goodison Park,60000,
+16,Nottingham Forest FC,N/A,"Old Trafford, London","60,000",Birmingham
+17,southampton,N/A,City Ground,,London
+18,tottenham,1886,Old Trafford,38750,Liverpool
+19,West Ham United,N/A,Goodison Park,,
+20,Wolves FC,18xx,"Gtech Community Stadium, London",38750,Birmingham

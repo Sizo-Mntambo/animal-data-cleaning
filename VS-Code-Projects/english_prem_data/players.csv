@@ -1,0 +1,251 @@
+player_id,team_id,name,position,age,height_cm,market_value_m
+1,4,harry kane,GK,21,180,$100m
+2,10,DARWIN NUNEZ,MF,24,6ft,80.0
+3,9,Mohamed Salah,FW,26,,
+4,11,harry kane,DF,32,185.5,
+5,4,ERLING HAALAND,AM,19,6ft,100
+6,14,Harry Kane,MF,29,,$100m
+7,7,Kevin De Bruyne,MF,35,185.5,100
+8,8,HARRY KANE,FW,18,180,$100m
+9,14,kevin de bruyne,DF,40,,80.0
+10,2,DECLAN RICE,DF,32,6ft,$100m
+11,8,Kevin De Bruyne,DF,30,6ft,$100m
+12,3,bukayo saka,AM,30,6ft,
+13,4,BUKAYO SAKA,AM,26,,
+14,20,jack grealish,MF,31,,80.0
+15,19,kevin de bruyne,GK,40,185.5,
+16,17,BRUNO FERNANDES,MF,31,,$100m
+17,20,Son Heung-min,MF,34,6ft,80.0
+18,11,jack grealish,AM,22,180,80.0
+19,13,harry kane,FW,35,,$100m
+20,10,,AM,37,6ft,80.0
+21,15,DECLAN RICE,AM,33,180,
+22,10,bruno fernandes,GK,25,6ft,100
+23,7,Harry Kane,GK,25,185.5,
+24,15,JACK GREALISH,FW,33,185.5,100
+25,5,Mohamed Salah,FW,25,180,80.0
+26,2,BRUNO FERNANDES,GK,32,180,80.0
+27,17,bruno fernandes,FW,37,185.5,80.0
+28,6,,MF,25,6ft,80.0
+29,8,,GK,40,6ft,100
+30,9,son heung-min,AM,20,180,100
+31,8,JACK GREALISH,DF,20,185.5,80.0
+32,11,,FW,19,180,80.0
+33,13,Darwin Nunez,AM,30,185.5,
+34,12,,FW,35,180,80.0
+35,8,,FW,18,185.5,$100m
+36,13,,DF,37,,80.0
+37,19,Darwin Nunez,GK,38,185.5,100
+38,15,Harry Kane,MF,30,6ft,100
+39,15,son heung-min,FW,26,185.5,$100m
+40,3,Declan Rice,AM,19,6ft,100
+41,3,Mohamed Salah,DF,24,,100
+42,8,,GK,36,180,80.0
+43,9,SON HEUNG-MIN,AM,37,,100
+44,10,Erling Haaland,MF,36,185.5,80.0
+45,7,ERLING HAALAND,GK,40,6ft,
+46,19,mohamed salah,AM,31,6ft,
+47,17,Son Heung-min,FW,33,,80.0
+48,12,DECLAN RICE,FW,23,6ft,80.0
+49,15,jack grealish,MF,25,,$100m
+50,15,,AM,37,185.5,$100m
+51,1,declan rice,DF,33,180,$100m
+52,9,son heung-min,AM,40,6ft,
+53,17,Kevin De Bruyne,DF,31,185.5,100
+54,16,,GK,20,6ft,100
+55,13,kevin de bruyne,AM,29,185.5,$100m
+56,14,bruno fernandes,MF,40,185.5,$100m
+57,10,BUKAYO SAKA,GK,24,6ft,
+58,18,HARRY KANE,DF,33,6ft,$100m
+59,4,kevin de bruyne,DF,29,180,$100m
+60,1,BRUNO FERNANDES,MF,19,,$100m
+61,5,Declan Rice,GK,36,6ft,80.0
+62,16,declan rice,DF,19,6ft,80.0
+63,4,,FW,20,,100
+64,5,darwin nunez,GK,25,,80.0
+65,20,DARWIN NUNEZ,AM,30,185.5,80.0
+66,10,,MF,36,,
+67,7,kevin de bruyne,GK,23,180,100
+68,18,ERLING HAALAND,GK,31,185.5,80.0
+69,10,MOHAMED SALAH,MF,40,6ft,80.0
+70,3,kevin de bruyne,AM,39,180,80.0
+71,4,BRUNO FERNANDES,DF,26,180,
+72,2,harry kane,AM,36,6ft,80.0
+73,4,declan rice,FW,26,185.5,80.0
+74,3,Darwin Nunez,FW,28,6ft,
+75,3,Kevin De Bruyne,MF,36,,100
+76,16,,MF,23,185.5,80.0
+77,3,declan rice,FW,28,6ft,
+78,6,,FW,27,185.5,
+79,15,erling haaland,MF,28,,80.0
+80,17,,FW,19,180,$100m
+81,20,,GK,24,6ft,100
+82,10,,GK,18,180,100
+83,10,Bruno Fernandes,AM,31,,100
+84,4,Declan Rice,DF,33,6ft,$100m
+85,14,,DF,32,180,80.0
+86,7,DARWIN NUNEZ,GK,26,185.5,$100m
+87,17,Bukayo Saka,MF,27,185.5,100
+88,15,,MF,28,185.5,80.0
+89,11,KEVIN DE BRUYNE,AM,30,180,80.0
+90,2,,FW,30,180,80.0
+91,2,harry kane,GK,32,,80.0
+92,1,,DF,20,185.5,$100m
+93,11,,GK,28,185.5,$100m
+94,16,Bruno Fernandes,AM,20,180,$100m
+95,8,,GK,38,,80.0
+96,6,Bukayo Saka,GK,28,,$100m
+97,12,,DF,25,185.5,100
+98,6,Harry Kane,AM,30,180,80.0
+99,19,HARRY KANE,FW,38,6ft,80.0
+100,9,,MF,39,180,
+101,15,son heung-min,FW,40,6ft,80.0
+102,10,,FW,21,180,80.0
+103,19,son heung-min,MF,18,185.5,$100m
+104,1,Darwin Nunez,AM,33,6ft,100
+105,20,SON HEUNG-MIN,DF,37,6ft,100
+106,4,mohamed salah,FW,19,6ft,100
+107,3,bukayo saka,FW,23,180,100
+108,18,son heung-min,DF,26,185.5,$100m
+109,11,,GK,22,180,80.0
+110,18,Son Heung-min,FW,18,6ft,
+111,15,son heung-min,AM,30,6ft,
+112,8,Declan Rice,AM,35,6ft,100
+113,3,declan rice,FW,21,180,
+114,2,,GK,21,180,100
+115,13,declan rice,AM,31,180,80.0
+116,4,,MF,19,6ft,100
+117,15,DECLAN RICE,MF,21,6ft,$100m
+118,2,jack grealish,DF,21,185.5,
+119,7,Darwin Nunez,GK,28,180,100
+120,19,Kevin De Bruyne,AM,24,180,100
+121,11,Harry Kane,MF,22,180,$100m
+122,6,Erling Haaland,DF,18,6ft,100
+123,19,Son Heung-min,DF,26,,100
+124,14,Bruno Fernandes,GK,33,185.5,$100m
+125,17,Darwin Nunez,FW,34,180,
+126,17,,GK,19,185.5,80.0
+127,14,,FW,20,,$100m
+128,20,Harry Kane,DF,26,6ft,80.0
+129,20,bruno fernandes,FW,34,185.5,
+130,4,BRUNO FERNANDES,FW,32,180,80.0
+131,11,,FW,21,6ft,80.0
+132,11,bukayo saka,DF,39,185.5,
+133,3,Erling Haaland,FW,21,6ft,100
+134,18,mohamed salah,GK,31,6ft,80.0
+135,2,bukayo saka,MF,21,180,100
+136,16,Kevin De Bruyne,MF,35,6ft,
+137,9,DARWIN NUNEZ,FW,35,,$100m
+138,1,harry kane,MF,28,6ft,
+139,6,,GK,22,,
+140,17,,FW,32,6ft,100
+141,12,bukayo saka,AM,37,,
+142,5,Harry Kane,GK,26,185.5,80.0
+143,16,,FW,26,180,
+144,12,Jack Grealish,MF,39,185.5,$100m
+145,2,,AM,19,,100
+146,10,KEVIN DE BRUYNE,MF,27,6ft,
+147,1,,DF,22,185.5,100
+148,17,bruno fernandes,GK,30,,80.0
+149,1,Declan Rice,MF,36,185.5,80.0
+150,14,Bukayo Saka,FW,18,6ft,100
+151,20,declan rice,GK,31,,100
+152,14,,AM,20,185.5,$100m
+153,11,kevin de bruyne,DF,20,,100
+154,12,SON HEUNG-MIN,DF,21,180,$100m
+155,7,HARRY KANE,GK,23,185.5,80.0
+156,19,,AM,38,6ft,$100m
+157,5,Declan Rice,FW,32,6ft,$100m
+158,19,mohamed salah,AM,20,6ft,80.0
+159,15,Mohamed Salah,MF,27,,
+160,20,,FW,36,,80.0
+161,19,kevin de bruyne,AM,33,180,
+162,15,erling haaland,GK,34,180,
+163,8,,AM,34,180,$100m
+164,12,,FW,28,,$100m
+165,3,Son Heung-min,AM,39,185.5,$100m
+166,9,DARWIN NUNEZ,MF,20,180,$100m
+167,10,JACK GREALISH,AM,40,,$100m
+168,18,jack grealish,DF,39,,80.0
+169,17,Son Heung-min,MF,27,180,100
+170,11,DECLAN RICE,DF,22,180,
+171,10,Erling Haaland,MF,37,180,80.0
+172,5,HARRY KANE,AM,23,185.5,
+173,14,SON HEUNG-MIN,FW,37,6ft,80.0
+174,8,BRUNO FERNANDES,MF,33,180,$100m
+175,19,,MF,30,185.5,100
+176,7,DARWIN NUNEZ,MF,19,185.5,$100m
+177,18,Erling Haaland,MF,20,180,$100m
+178,15,BRUNO FERNANDES,FW,20,180,80.0
+179,12,,GK,30,6ft,100
+180,13,erling haaland,DF,18,6ft,
+181,11,HARRY KANE,GK,27,185.5,100
+182,16,Declan Rice,GK,18,6ft,100
+183,5,,GK,27,180,$100m
+184,4,MOHAMED SALAH,FW,38,185.5,
+185,4,Declan Rice,AM,36,180,100
+186,10,Jack Grealish,AM,29,180,80.0
+187,6,erling haaland,GK,34,,80.0
+188,16,,MF,26,,$100m
+189,3,SON HEUNG-MIN,GK,36,6ft,100
+190,2,son heung-min,DF,39,185.5,80.0
+191,6,Harry Kane,FW,19,6ft,100
+192,2,Kevin De Bruyne,MF,27,185.5,80.0
+193,9,MOHAMED SALAH,MF,29,,$100m
+194,9,erling haaland,FW,30,185.5,80.0
+195,11,,FW,29,6ft,
+196,14,,AM,23,6ft,$100m
+197,4,erling haaland,MF,27,185.5,80.0
+198,6,declan rice,FW,19,6ft,80.0
+199,9,Mohamed Salah,FW,29,180,
+200,5,,GK,22,,100
+201,12,,AM,19,180,80.0
+202,12,,GK,36,180,$100m
+203,13,son heung-min,DF,21,,100
+204,16,,AM,21,6ft,$100m
+205,15,kevin de bruyne,FW,24,,100
+206,3,DECLAN RICE,FW,20,6ft,$100m
+207,3,bruno fernandes,MF,23,180,$100m
+208,17,Kevin De Bruyne,DF,22,180,80.0
+209,1,son heung-min,FW,35,180,
+210,3,,FW,34,185.5,80.0
+211,19,ERLING HAALAND,MF,38,,80.0
+212,15,bruno fernandes,DF,35,180,100
+213,14,Bruno Fernandes,GK,34,180,$100m
+214,6,harry kane,DF,29,6ft,
+215,9,kevin de bruyne,DF,38,6ft,
+216,17,HARRY KANE,DF,39,6ft,
+217,1,Erling Haaland,AM,26,180,80.0
+218,20,,AM,27,6ft,80.0
+219,8,jack grealish,FW,20,,100
+220,15,,FW,24,6ft,100
+221,11,son heung-min,FW,22,6ft,
+222,11,,GK,26,185.5,100
+223,5,Erling Haaland,MF,30,185.5,100
+224,6,son heung-min,DF,23,185.5,80.0
+225,16,,GK,20,185.5,80.0
+226,8,kevin de bruyne,GK,19,6ft,80.0
+227,20,declan rice,AM,18,,80.0
+228,5,bukayo saka,FW,29,,80.0
+229,2,DARWIN NUNEZ,MF,35,6ft,
+230,13,,AM,26,,100
+231,4,jack grealish,MF,35,6ft,100
+232,7,,AM,19,,
+233,5,,AM,32,180,100
+234,11,darwin nunez,DF,30,6ft,$100m
+235,17,,AM,27,185.5,
+236,12,Son Heung-min,FW,36,6ft,
+237,20,declan rice,AM,36,180,
+238,19,DECLAN RICE,AM,38,185.5,100
+239,8,Mohamed Salah,DF,18,185.5,$100m
+240,14,,DF,31,185.5,
+241,5,BRUNO FERNANDES,AM,28,185.5,80.0
+242,11,,AM,28,6ft,$100m
+243,20,DECLAN RICE,DF,26,6ft,100
+244,10,BUKAYO SAKA,FW,28,185.5,$100m
+245,18,bukayo saka,GK,36,185.5,80.0
+246,12,harry kane,GK,27,,$100m
+247,15,,DF,24,6ft,$100m
+248,5,ERLING HAALAND,DF,19,180,100
+249,2,,MF,40,185.5,
+250,5,MOHAMED SALAH,FW,38,185.5,80.0
